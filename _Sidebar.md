@@ -1,6 +1,6 @@
 # Description
 
-* [Introduction](https://github.com/EtienneCmb/visbrain/wiki/Introduction)
+* [Introduction](https://github.com/EtienneCmb/visbrain/wiki/Home)
 * [Requirements & installation](https://github.com/EtienneCmb/visbrain/wiki/Installation)
 * [Authors and contributors](https://github.com/EtienneCmb/visbrain/wiki/Authors-and-contributors)
 
