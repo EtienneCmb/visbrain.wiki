@@ -17,6 +17,7 @@
 * iraquitan
 * kdeleeuw11
 * kevroy314
+* pausz
 * Thomas Thiery
 * Anne-Lise Saive
 * Golnush Alamian
