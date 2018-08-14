@@ -1,3 +1,5 @@
+Note that Visbrain is a **Python 3** package that works best with python scripts (*.py). On some systems, it might works inside iPython (and rarely in Jupyter)
+
 ## Dependencies
 
 ### Main dependencies
@@ -26,7 +28,11 @@ Depending of usages, some additional packages might be needed :
 
 ## Installation options
 
-Note that Visbrain is a **Python 3** package that works best with python scripts (*.py). On some systems, it might works inside iPython (and rarely in Jupyter)
+We provide several installation options depending on your needs :
+* **[Regular installation](https://github.com/EtienneCmb/visbrain/wiki/Installation/_edit#regular-installation)** : install the latest stable version from PyPi
+* **[Latest master version](https://github.com/EtienneCmb/visbrain/wiki/Installation/_edit#latest-master-version)** : install the latest master version on github
+* **[Developer mode](https://github.com/EtienneCmb/visbrain/wiki/Installation/_edit#developer-mode)** : if you intend to contribute to visbrain or just want latest features (using `git pull`)
+* **[Configure a full conda environnement](https://github.com/EtienneCmb/visbrain/wiki/Installation/_edit#configure-a-full-conda-environnement)** : configure your conda environnement from scratch
 
 ### Regular installation
 
@@ -34,7 +40,7 @@ Install the latest stable version from PyPi :
 
 `pip install visbrain`
 
-### Latest installation
+### Latest master version
 
 * Install the latest vispy : 
 
@@ -44,7 +50,7 @@ Install the latest stable version from PyPi :
 
 `pip install git+https://github.com/EtienneCmb/visbrain.git`
 
-### Install in developer mode
+### Developer mode
 
 ```
 git clone https://github.com/EtienneCmb/visbrain.git visbrain/
@@ -53,7 +59,7 @@ python setup.py develop
 git checkout develop
 ```
 
-### Configure a full conda environnement for visbrain
+### Configure a full conda environnement
 
 ```
 conda create -q -n py36 python=3.6 numpy scipy pip
