@@ -1,1 +1,1 @@
-![](https://cours.edulib.org/static/images/edulib-theme/institutions/umontreal.png)
+![](https://nouvelles.umontreal.ca/assets/img/logo_udem_reg.svg)
