@@ -1,4 +1,4 @@
-Note that Visbrain is a **Python 3** package that works best with python scripts (*.py). On some systems, it might works inside iPython (and rarely in Jupyter)
+Note that Visbrain is a **Python 3** package that works best with python scripts (*.py). On some systems, it might works inside iPython (and rarely in Jupyter but you might be lucky !)
 
 ## Dependencies
 
