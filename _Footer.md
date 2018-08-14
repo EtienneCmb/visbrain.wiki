@@ -1,1 +1,1 @@
-footer
+![](https://cours.edulib.org/static/images/edulib-theme/institutions/umontreal.png)
