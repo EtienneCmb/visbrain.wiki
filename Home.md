@@ -1,1 +1,1 @@
-Welcome to the visbrain wiki!
+![](http://visbrain.org/_static/visbrain.png)
