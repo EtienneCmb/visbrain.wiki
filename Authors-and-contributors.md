@@ -21,3 +21,5 @@
 * Thomas Thiery
 * Anne-Lise Saive
 * Golnush Alamian
+* Maxime Faure
+* Sébastien Gerphanon
